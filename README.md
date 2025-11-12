@@ -2,7 +2,6 @@
 
 ###
 
-<p align="left">Gabriel Couto<br>22 anos</p>
 
 ###
 
