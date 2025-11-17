@@ -12,7 +12,7 @@
 <p align="left"></p>
 
 ###
-
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielCoutooo&layout=donut)](https://github.com/anuraghazra/github-readme-stats)
 <h2 align="left">I code with</h2>
 
 ###
